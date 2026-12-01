@@ -14207,6 +14207,21 @@
     },
     {
         "id": "jl_956",
+        "name": "JETE Run 2027",
+        "date": "2027-09-05",
+        "city": "Surabaya, Jawa Timur",
+        "province": "Jawa Timur",
+        "distances": [
+            "5K",
+            "10K"
+        ],
+        "runType": "ROAD",
+        "regType": "FCFS",
+        "status": "UPCOMING",
+        "registerUrl": "https://jadwallari.id/events/jete-run/"
+    },
+    {
+        "id": "jl_957",
         "name": "Bromo Marathon 2027",
         "date": "2027-09-05",
         "city": "Pasuruan, Jawa Timur",
