@@ -13606,23 +13606,6 @@
     },
     {
         "id": "jl_917",
-        "name": "Lake Toba Cross Island Run 2026",
-        "date": "2026-12-20",
-        "city": "Simalungun, Sumatera Utara",
-        "province": "Lainnya",
-        "distances": [
-            "Family Fun Run",
-            "5K",
-            "10K",
-            "HM"
-        ],
-        "runType": "ROAD",
-        "regType": "FCFS",
-        "status": "UPCOMING",
-        "registerUrl": "https://jadwallari.id/events/lake-toba-cross-island-run/"
-    },
-    {
-        "id": "jl_918",
         "name": "LARATA RUN 2026",
         "date": "2026-12-20",
         "city": "Jakarta Utara, DKI Jakarta",
@@ -13637,7 +13620,7 @@
         "registerUrl": "https://jadwallari.id/events/larata-run/"
     },
     {
-        "id": "jl_919",
+        "id": "jl_918",
         "name": "Pine Run 2026",
         "date": "2026-12-20",
         "city": "Bandung Barat, Jawa Barat",
@@ -13652,7 +13635,7 @@
         "registerUrl": "https://jadwallari.id/events/pine-run/"
     },
     {
-        "id": "jl_920",
+        "id": "jl_919",
         "name": "TMD Run 2026",
         "date": "2026-12-20",
         "city": "Denpasar, Bali",
@@ -13666,7 +13649,7 @@
         "registerUrl": "https://jadwallari.id/events/tmd-run/"
     },
     {
-        "id": "jl_921",
+        "id": "jl_920",
         "name": "UGM Ultra Charity Run",
         "date": "2026-12-20",
         "city": "Sleman, DI Yogyakarta",
@@ -13687,7 +13670,7 @@
         "registerUrl": "https://jadwallari.id/events/ugm-ultra-charity-run/"
     },
     {
-        "id": "jl_922",
+        "id": "jl_921",
         "name": "Eduversal Charity Virtual Run & Ride (EDURUN 2027)",
         "date": "2027-01-27",
         "city": "Anywhere",
@@ -13702,7 +13685,7 @@
         "registerUrl": "https://jadwallari.id/events/edurun-virtual-run-and-ride/"
     },
     {
-        "id": "jl_923",
+        "id": "jl_922",
         "name": "KDS Charity Run 2026",
         "date": "2026-12-27",
         "city": "Banjarnegara, Jawa Tengah",
@@ -13716,7 +13699,7 @@
         "registerUrl": "https://jadwallari.id/events/kds-charity-run/"
     },
     {
-        "id": "jl_924",
+        "id": "jl_923",
         "name": "NLC Borobudur 10K",
         "date": "2027-01-03",
         "city": "Magelang, Jawa Tengah",
@@ -13732,7 +13715,7 @@
         "registerUrl": "https://jadwallari.id/events/nlc-borobudur-10k/"
     },
     {
-        "id": "jl_925",
+        "id": "jl_924",
         "name": "MÖVINC Virtual Fun Run 2027",
         "date": "2027-01-11",
         "city": "Anywhere",
@@ -13746,7 +13729,7 @@
         "registerUrl": "https://jadwallari.id/events/movinc-virtual-fun-run/"
     },
     {
-        "id": "jl_926",
+        "id": "jl_925",
         "name": "Lintas Sentul Trail Run 2027",
         "date": "2027-01-16",
         "city": "Bogor, Jawa Barat",
@@ -13763,7 +13746,7 @@
         "registerUrl": "https://jadwallari.id/events/lintas-sentul-trail-run/"
     },
     {
-        "id": "jl_927",
+        "id": "jl_926",
         "name": "Ciletuh Geopark Run 2027",
         "date": "2027-01-17",
         "city": "Sukabumi, Jawa Barat",
@@ -13779,7 +13762,7 @@
         "registerUrl": "https://jadwallari.id/events/ciletuh-geopark-run/"
     },
     {
-        "id": "jl_928",
+        "id": "jl_927",
         "name": "Dilem Wilis Trenggalek Trail Run",
         "date": "2027-01-17",
         "city": "Trenggalek, Jawa Timur",
@@ -13794,7 +13777,7 @@
         "registerUrl": "https://jadwallari.id/events/dilem-wilis-trenggalek-trail-run/"
     },
     {
-        "id": "jl_929",
+        "id": "jl_928",
         "name": "eLBe Run 2027",
         "date": "2027-01-17",
         "city": "Cilacap, Jawa Tengah",
@@ -13809,7 +13792,7 @@
         "registerUrl": "https://jadwallari.id/events/elbe-run/"
     },
     {
-        "id": "jl_930",
+        "id": "jl_929",
         "name": "Gajah Run 2027",
         "date": "2027-01-17",
         "city": "Surabaya, Jawa Timur",
@@ -13825,7 +13808,7 @@
         "registerUrl": "https://jadwallari.id/events/gajah-run/"
     },
     {
-        "id": "jl_931",
+        "id": "jl_930",
         "name": "HOKIBANK Run 2027",
         "date": "2027-01-17",
         "city": "Denpasar, Bali",
@@ -13840,7 +13823,7 @@
         "registerUrl": "https://jadwallari.id/events/hokibank-run/"
     },
     {
-        "id": "jl_932",
+        "id": "jl_931",
         "name": "Indonesia Women Half Marathon 2027",
         "date": "2027-01-17",
         "city": "Jakarta Pusat, DKI Jakarta",
@@ -13854,7 +13837,7 @@
         "registerUrl": "https://jadwallari.id/events/indonesia-women-half-marathon/"
     },
     {
-        "id": "jl_933",
+        "id": "jl_932",
         "name": "Jakarta One Running Series: Jakarta Utara",
         "date": "2027-01-17",
         "city": "Jakarta Utara, DKI Jakarta",
@@ -13868,7 +13851,7 @@
         "registerUrl": "https://jadwallari.id/events/jakarta-one-running-series-jakarta-utara/"
     },
     {
-        "id": "jl_934",
+        "id": "jl_933",
         "name": "KHM Run 2027",
         "date": "2027-01-17",
         "city": "Lumajang, Jawa Timur",
@@ -13882,7 +13865,7 @@
         "registerUrl": "https://jadwallari.id/events/khm-run/"
     },
     {
-        "id": "jl_935",
+        "id": "jl_934",
         "name": "Tak Sabar Run 2027",
         "date": "2027-01-17",
         "city": "Batam, Kepulauan Riau",
@@ -13896,7 +13879,7 @@
         "registerUrl": "https://jadwallari.id/events/tak-sabar-run/"
     },
     {
-        "id": "jl_936",
+        "id": "jl_935",
         "name": "Batam Fun Run 7.8K",
         "date": "2027-01-23",
         "city": "Batam, Kepulauan Riau",
@@ -13910,7 +13893,7 @@
         "registerUrl": "https://jadwallari.id/events/batam-fun-run/"
     },
     {
-        "id": "jl_937",
+        "id": "jl_936",
         "name": "Trans Barelang Ultra Marathon 2027",
         "date": "2027-01-23",
         "city": "Batam, Kepulauan Riau",
@@ -13925,7 +13908,7 @@
         "registerUrl": "https://jadwallari.id/events/trans-barelang-ultra-marathon/"
     },
     {
-        "id": "jl_938",
+        "id": "jl_937",
         "name": "Arutmin Borneo Run",
         "date": "2027-01-24",
         "city": "Banjarbaru, Kalimantan Selatan",
@@ -13941,7 +13924,7 @@
         "registerUrl": "https://jadwallari.id/events/arutmin-borneo-run/"
     },
     {
-        "id": "jl_939",
+        "id": "jl_938",
         "name": "EMBA JETBUS Run Malang 10K",
         "date": "2027-01-24",
         "city": "Malang, Jawa Timur",
@@ -13956,7 +13939,7 @@
         "registerUrl": "https://jadwallari.id/events/malang-run/"
     },
     {
-        "id": "jl_940",
+        "id": "jl_939",
         "name": "PSMTI Imlek Fun Run 7.8K",
         "date": "2027-01-24",
         "city": "Batam, Kepulauan Riau",
@@ -13970,7 +13953,7 @@
         "registerUrl": "https://jadwallari.id/events/psmti-imlek-fun-run/"
     },
     {
-        "id": "jl_941",
+        "id": "jl_940",
         "name": "Tahura Trail Running Race 2027",
         "date": "2027-01-30",
         "city": "Bandung, Jawa Barat",
@@ -13988,7 +13971,7 @@
         "registerUrl": "https://jadwallari.id/events/tahura-trail-running-race/"
     },
     {
-        "id": "jl_942",
+        "id": "jl_941",
         "name": "Brotoseno Run 2027",
         "date": "2027-01-31",
         "city": "Nganjuk, Jawa Timur",
@@ -14003,7 +13986,7 @@
         "registerUrl": "https://jadwallari.id/events/brotoseno-run/"
     },
     {
-        "id": "jl_943",
+        "id": "jl_942",
         "name": "City by Cities",
         "date": "2027-01-31",
         "city": "Semarang, Jawa Tengah",
@@ -14018,7 +14001,7 @@
         "registerUrl": "https://jadwallari.id/events/city-by-cities/"
     },
     {
-        "id": "jl_944",
+        "id": "jl_943",
         "name": "Pontianak City Run 2027",
         "date": "2027-01-31",
         "city": "Pontianak, Kalimantan Barat",
@@ -14035,7 +14018,7 @@
         "registerUrl": "https://jadwallari.id/events/pontianak-city-run/"
     },
     {
-        "id": "jl_945",
+        "id": "jl_944",
         "name": "Sincia Run 2027",
         "date": "2027-01-31",
         "city": "Surabaya, Jawa Timur",
@@ -14050,7 +14033,7 @@
         "registerUrl": "https://jadwallari.id/events/sincia-run/"
     },
     {
-        "id": "jl_946",
+        "id": "jl_945",
         "name": "Sanur Bali International Half Marathon 2027",
         "date": "2027-02-07",
         "city": "Denpasar, Bali",
@@ -14066,7 +14049,7 @@
         "registerUrl": "https://jadwallari.id/events/sanur-bali-half-marathon/"
     },
     {
-        "id": "jl_947",
+        "id": "jl_946",
         "name": "Solo Imlek Run 2027",
         "date": "2027-02-07",
         "city": "Surakarta, Jawa Tengah",
@@ -14081,7 +14064,7 @@
         "registerUrl": "https://jadwallari.id/events/solo-imlek-run/"
     },
     {
-        "id": "jl_948",
+        "id": "jl_947",
         "name": "Sumatera Ekspres Musi Run Seri VII 2027",
         "date": "2027-02-07",
         "city": "Palembang, Sumatera Selatan",
@@ -14096,7 +14079,7 @@
         "registerUrl": "https://jadwallari.id/events/musi-run/"
     },
     {
-        "id": "jl_949",
+        "id": "jl_948",
         "name": "Jakarta One Running Series: Jakarta Barat",
         "date": "2027-03-21",
         "city": "Jakarta Barat, DKI Jakarta",
@@ -14110,7 +14093,7 @@
         "registerUrl": "https://jadwallari.id/events/jakarta-one-running-series-jakarta-barat/"
     },
     {
-        "id": "jl_950",
+        "id": "jl_949",
         "name": "Forest Adventure Trail #3 2027",
         "date": "2027-04-04",
         "city": "Karanganyar, Jawa Tengah",
@@ -14127,7 +14110,7 @@
         "registerUrl": "https://jadwallari.id/events/forest-adventure-trail/"
     },
     {
-        "id": "jl_951",
+        "id": "jl_950",
         "name": "Jakarta One Running Series: Jakarta Timur",
         "date": "2027-04-25",
         "city": "Jakarta Timur, DKI Jakarta",
@@ -14141,7 +14124,7 @@
         "registerUrl": "https://jadwallari.id/events/jakarta-one-running-series-jakarta-timur/"
     },
     {
-        "id": "jl_952",
+        "id": "jl_951",
         "name": "BFI Run 2027",
         "date": "2027-05-30",
         "city": "Tangerang, Banten",
@@ -14157,7 +14140,7 @@
         "registerUrl": "https://jadwallari.id/events/bfi-run/"
     },
     {
-        "id": "jl_953",
+        "id": "jl_952",
         "name": "Jakarta One Running Series: Jakarta Pusat",
         "date": "2027-06-06",
         "city": "Jakarta Pusat, DKI Jakarta",
@@ -14171,7 +14154,7 @@
         "registerUrl": "https://jadwallari.id/events/jakarta-one-running-series-jakarta-pusat/"
     },
     {
-        "id": "jl_954",
+        "id": "jl_953",
         "name": "Jakarta International Marathon 2027",
         "date": "2027-06-12",
         "city": "Jakarta Pusat, DKI Jakarta",
@@ -14188,7 +14171,7 @@
         "registerUrl": "https://jadwallari.id/events/jakarta-international-marathon/"
     },
     {
-        "id": "jl_955",
+        "id": "jl_954",
         "name": "Dieng Caldera Race 2027",
         "date": "2027-06-18",
         "city": "Wonosobo, Jawa Tengah",
@@ -14206,7 +14189,7 @@
         "registerUrl": "https://jadwallari.id/events/dieng-caldera-race/"
     },
     {
-        "id": "jl_956",
+        "id": "jl_955",
         "name": "JETE Run 2027",
         "date": "2027-09-05",
         "city": "Surabaya, Jawa Timur",
@@ -14221,7 +14204,7 @@
         "registerUrl": "https://jadwallari.id/events/jete-run/"
     },
     {
-        "id": "jl_957",
+        "id": "jl_956",
         "name": "Bromo Marathon 2027",
         "date": "2027-09-05",
         "city": "Pasuruan, Jawa Timur",
